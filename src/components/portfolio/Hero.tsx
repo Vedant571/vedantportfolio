@@ -324,7 +324,7 @@ function PhotoFrame() {
         className="glass absolute -left-4 top-10 rounded-2xl px-4 py-3 shadow-lg md:-left-8"
       >
         <p className="font-mono text-[10px] text-muted-foreground">CGPA</p>
-        <p className="text-gradient text-xl font-bold">8.57</p>
+        <p className="text-gradient text-xl font-bold">8.64</p>
       </motion.div>
       <motion.div
         animate={{ y: [0, 12, 0] }}

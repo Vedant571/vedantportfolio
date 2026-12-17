@@ -22,7 +22,7 @@ const educationData = [
     institution: "SVKM's Usha Pravin Gandhi College of Arts, Science & Commerce",
     location: "📍 Mumbai, Maharashtra",
     years: "2024 – 2027",
-    cgpa: "8.57",
+    cgpa: "8.64",
     cgpaMax: "10",
     semesters: [
       { sem: "Semester I", gpa: "8.55" },

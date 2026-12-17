@@ -86,7 +86,7 @@ export default function AboutPreview() {
                 },
                 {
                   icon: GraduationCap,
-                  text: "B.Sc. IT · CGPA 8.57",
+                  text: "B.Sc. IT · CGPA 8.64",
                   label: "Education",
                   color: "text-accent",
                 },

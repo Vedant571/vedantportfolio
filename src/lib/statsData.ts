@@ -3,7 +3,7 @@ import { GraduationCap, Trophy, Code2, BadgeCheck } from "lucide-react";
 export const sharedStats = [
   { 
     icon: GraduationCap, 
-    value: 8.57, 
+    value: 8.64, 
     suffix: "", 
     label: "CGPA", 
     title: "Current CGPA", 

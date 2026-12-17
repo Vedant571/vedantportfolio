@@ -111,7 +111,7 @@ export default function About() {
             <div className="space-y-4">
               {[
                 { icon: MapPin, text: "Mira Road, Mumbai, IN", label: "Location", color: "text-primary" },
-                { icon: GraduationCap, text: "B.Sc. IT · CGPA 8.57", label: "Education", color: "text-accent" },
+                { icon: GraduationCap, text: "B.Sc. IT · CGPA 8.64", label: "Education", color: "text-accent" },
                 { icon: Trophy, text: "1st Place · INNOVEX Hackathon", label: "Recognition", color: "text-primary" },
                 { icon: Briefcase, text: "2 Software Internships Done", label: "Experience", color: "text-accent" },
                 { icon: HeartHandshake, text: "60+ Community Volunteering Hours", label: "Volunteering", color: "text-primary" },

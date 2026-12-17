@@ -105,7 +105,7 @@ function ResumePage() {
                   <p className="text-xs text-primary font-semibold mt-0.5">
                     SVKM's Usha Pravin Gandhi College of Arts, Science & Commerce, Mumbai
                   </p>
-                  <p className="text-[10px] text-muted-foreground mt-1">Current CGPA: 8.57 / 10</p>
+                  <p className="text-[10px] text-muted-foreground mt-1">Current CGPA: 8.64 / 10</p>
                 </div>
                 <div className="border-t border-white/5 pt-2">
                   <div className="flex justify-between items-baseline">
